@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="When the Advocate Becomes the Gatekeeper — a first-person reflection on epistemic injustice within the autistic community."
+    />
+    <title>When the Advocate Becomes the Gatekeeper | UNMASKED</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site">
+      <aside class="theme-bar" aria-label="Display controls">
+        <span class="control-label">COLOR THEME //</span>
+        <div class="theme-options" id="theme-options"></div>
+        <div class="brightness-control">
+          <label for="brightness">BRIGHTNESS //</label>
+          <input id="brightness" type="range" min="70" max="130" step="5" value="100" />
+          <output for="brightness" id="brightness-output">100%</output>
+        </div>
+      </aside>
+
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="UNMASKED article home">
+          <span class="brand-mark"></span>
+          <span>UN<span>MASKED</span></span>
+        </a>
+        <span class="site-tag">AUTISTIC BLOG</span>
+      </header>
+
+      <main id="top">
+        <header class="article-header">
+          <div class="article-glow"></div>
+          <div class="article-heading">
+            <div class="article-meta">
+              <span class="tag" id="article-tag"></span>
+              <span id="article-date"></span>
+              <span aria-hidden="true">·</span>
+              <span id="article-read-time"></span>
+            </div>
+            <h1 id="article-title"></h1>
+            <p id="article-subtitle"></p>
+          </div>
+        </header>
+
+        <div class="article-divider"></div>
+        <article class="article-body" id="article-body"></article>
+      </main>
+
+      <footer>
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark"></span>
+          <span>UN<span>MASKED</span></span>
+        </a>
+        <p>© 2026 UNMASKED · FIRST-PERSON AUTISTIC WRITING · ALL VIEWS PERSONAL</p>
+      </footer>
+    </div>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded article image" hidden>
+      <div class="lightbox-content">
+        <button type="button" id="lightbox-close">CLOSE</button>
+        <img id="lightbox-image" alt="" />
+      </div>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
