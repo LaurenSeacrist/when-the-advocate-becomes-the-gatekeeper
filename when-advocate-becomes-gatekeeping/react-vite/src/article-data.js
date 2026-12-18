@@ -6,7 +6,7 @@ export const article = {
   readTime: "16 MIN READ",
   body: [
       { bold: true, text: `TW: Discussions of abuse, trauma, homelessness, institutionalization, and ableism.` },
-      { italic: true, text: `This blog is based on my personal recollection. I am not sharing it to encourage harassment or hatred toward anyone.` },
+      { italic: true, text: `This blog is based on my personal experiences and recollection. I am not sharing it to encourage harassment or hatred toward anyone.` },
       { text: `In 2024, I attended AutFest in Albuquerque, New Mexico. I wanted to learn more about autism advocacy, meet people within the autistic community, and explore ways to use my education and personal experiences to help others. I never expected to leave the event questioning my abilities, my dreams, and whether my voice belonged in the community at all.` },
       { bold: true, text: `Now, the following may make you feel very uneasy, so hear me out before proceeding. . .` },
       { text: `Having to grow up in a box, not having much autonomy, and enduring much neglect and abuse within the household, one of the things I wasn’t able to fully comprehend was how people gave advice to things. At times, I unknowingly used a form of creative reinterpretation through the lens of my lived experiences. So when I share my negative experiences with Temple, there will be references to her BS advice that I didn’t fully take in years ago, before meeting her, so please keep this in mind and know that I currently do not agree with her ideologies, nor will I ever. Sometimes, we learn things the hard way, after all, so I do ask for understanding here.` },
